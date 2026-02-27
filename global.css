@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        /* Light Mode Colors (Default) - RGB values */
+        --primary: 0 184 124;
+        /* #00b87c */
+        --background: 255 255 255;
+        /* #ffffff */
+        --card: 247 250 252;
+        /* #f7fafc */
+        --secondary: 113 128 150;
+        /* #718096 */
+        --error: 229 62 62;
+        /* #e53e3e */
+        --surface: 237 242 247;
+        /* #edf2f7 */
+        --text: 26 32 44;
+        /* #1a202c */
+    }
+
+    .dark {
+        /* Dark Mode Colors - RGB values */
+        --primary: 0 184 124;
+        /* #00b87c */
+        --background: 2 18 14;
+        /* #02120e */
+        --card: 5 32 26;
+        /* #05201a */
+        --secondary: 160 174 192;
+        /* #a0aec0 */
+        --error: 229 62 62;
+        /* #e53e3e */
+        --surface: 10 47 38;
+        /* #0a2f26 */
+        --text: 255 255 255;
+        /* #ffffff */
+    }
+}
